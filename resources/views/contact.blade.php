@@ -6,6 +6,7 @@
 <body>
     <h1 class="justify-self-center text-black font-bold">Contactgegevens</h1>
     <div class="text-center">
+                <a href="{{ route('home') }}"><button class="bg-gray-400 cursor-pointer rounded-2xl">home</button></a>
     <p>Innovatiestraat 123</p><br>
     <p>1234 AB Techstad</p><br>
     <p>Telefoon: +31 (0)6 1234 5678</p><br>

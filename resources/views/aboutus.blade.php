@@ -5,6 +5,7 @@
     </head>
     <body>
         <div class="text-black text-center">
+                    <a href="{{ route('home') }}"><button class="bg-gray-400 cursor-pointer rounded-2xl">home</button></a>
         <h1 class=" font-bold">Visie</h1>
         <p>Bij Fictief Bedrijf B.V. geloven we dat technologie een hulpmiddel moet zijn dat het leven van mensen eenvoudiger en leuker maakt. Onze visie is om softwareoplossingen te creëren die betrouwbaar, gebruiksvriendelijk en duurzaam zijn, zodat zowel bedrijven als individuen hier optimaal van kunnen profiteren.</p>
         <h1 class=" font-bold">Missie</h1>

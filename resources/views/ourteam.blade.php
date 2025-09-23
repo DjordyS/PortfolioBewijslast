@@ -3,6 +3,7 @@
         <title>Ons team</title>
     </head>
     <body>
+        <a href="{{ route('home') }}"><button class="bg-gray-400 cursor-pointer rounded-2xl">home</button></a>
         <div class="text-black text-center justify-self-center flex flex-col space-y-4 sm:flex-row sm:space-x-5 sm:space-y-0 justify-center">
         <h1>Ons Team</h1>
         <p>Maak kennis met de mensen achter Fictief Bedrijf B.V.. Ons team bestaat uit enthousiaste en deskundige professionals die samenwerken om de beste softwareoplossingen te ontwikkelen.</p><br>

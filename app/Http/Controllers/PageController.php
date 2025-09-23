@@ -18,11 +18,11 @@ class PageController extends Controller
 
     public function aboutUs()
     {
-        return view('about_us');
+        return view('aboutus');
     }
 
     public function ourTeam()
     {
-        return view('our_team');
+        return view('ourteam');
     }
 }
