@@ -1,0 +1,89 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class ContractorsSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        DB::table('contractors')->insert([
+            [
+                'id' => 1,
+                'contractor_code' => 'CTR-001',
+                'legal_name' => 'Bosman Bouw B.V.',
+                'trade' => 'other',
+                'country' => 'FR',
+            ],
+            [
+                'id' => 2,
+                'contractor_code' => 'CTR-002',
+                'legal_name' => 'Bosman Bouw B.V.',
+                'trade' => 'concrete',
+                'country' => 'NL',
+            ],
+            [
+                'id' => 3,
+                'contractor_code' => 'CTR-003',
+                'legal_name' => 'De Groot Bouw B.V.',
+                'trade' => 'general',
+                'country' => 'DK',
+            ],
+            [
+                'id' => 4,
+                'contractor_code' => 'CTR-004',
+                'legal_name' => 'Koster Bouw B.V.',
+                'trade' => 'carpentry',
+                'country' => 'BE',
+            ],
+            [
+                'id' => 5,
+                'contractor_code' => 'CTR-005',
+                'legal_name' => 'De Groot Bouw B.V.',
+                'trade' => 'concrete',
+                'country' => 'FR',
+            ],
+            [
+                'id' => 6,
+                'contractor_code' => 'CTR-006',
+                'legal_name' => 'Bosman Bouw B.V.',
+                'trade' => 'landscaping',
+                'country' => 'SE',
+            ],
+            [
+                'id' => 7,
+                'contractor_code' => 'CTR-007',
+                'legal_name' => 'Bosman Bouw B.V.',
+                'trade' => 'landscaping',
+                'country' => 'DE',
+            ],
+            [
+                'id' => 8,
+                'contractor_code' => 'CTR-008',
+                'legal_name' => 'Van Leeuwen Bouw B.V.',
+                'trade' => 'plumbing',
+                'country' => 'FR',
+            ],
+            [
+                'id' => 9,
+                'contractor_code' => 'CTR-009',
+                'legal_name' => 'Bosman Bouw B.V.',
+                'trade' => 'other',
+                'country' => 'ES',
+            ],
+            [
+                'id' => 10,
+                'contractor_code' => 'CTR-010',
+                'legal_name' => 'Van Leeuwen Bouw B.V.',
+                'trade' => 'roofing',
+                'country' => 'IT',
+            ],
+        ]);
+    }
+}
+?>
